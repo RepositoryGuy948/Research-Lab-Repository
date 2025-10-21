@@ -29,4 +29,4 @@ while [ "$count" -ge 1 ]; do
     count=$((count - 1))
 done
 
-echo "Countdown complete."
+echo "Liftoff!"
