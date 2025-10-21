@@ -1,11 +1,11 @@
-
 #!/bin/bash
 
 response=""
- "YES"
-until [ "$response" = "YES" ]; do
+
+until [ "$response" = "YES" ] || [ "$response" = "Yes" ] || [ "$response" = "yes" ]; do
     read -p "Please type YES to continue: " response
 done
 
-echo "Confirmation received. Continuing with the script..."
+echo "Confirmation received. Proceeding... "
+
 
