@@ -12,3 +12,5 @@ echo "------------------------------"
 
 echo "------------------------------"
 echo "Daily tasks complete."
+
+echo "Task run by $USER on $(date)" >> summary.txt
