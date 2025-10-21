@@ -9,9 +9,13 @@ show_user() {
   echo "Current Hostname: $HOSTNAME"
 }
 
-echo "--- Testing Functions ---"
-show_date
-echo "-------------------------"
-show_user
-echo "-------------------------"
+main() {
+  echo "--- Lab Tools Script ---"
+  show_date
+  echo "-------------------------"
+  show_user
+  echo "-------------------------"
+  echo "Script finished."
+}
 
+main
