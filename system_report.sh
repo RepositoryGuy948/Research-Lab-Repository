@@ -1,20 +1,16 @@
 #!/bin/bash
-
 show_uptime() {
   echo "--- System Uptime ---"
   uptime
   echo ""
 }
-
 show_disk() {
   echo "--- Disk Usage ---"
   df -h
   echo ""
 }
-
 while true; do
-  clear
-  
+  clear 
   echo "==================================="
   echo "     System Report Menu"
   echo "==================================="
@@ -41,5 +37,5 @@ while true; do
       ;;
   esac
 
-  read -p "Press Enter to continue..."
+  read -p "System report closed..."
 done
