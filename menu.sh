@@ -1,7 +1,6 @@
 #!/bin/bash
 
 while true; do
-
     clear
 
     echo "=============================="
@@ -38,3 +37,4 @@ while true; do
     echo ""
     read -p "Press Enter to continue..."
 done
+
